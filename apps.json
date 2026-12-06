@@ -13,6 +13,14 @@
       "tintColor": "33DBB9",
       "versions": [
         {
+          "version": "0.1.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/mahdi88m2025-afk/Harbor-X-iOS-Releases/releases/download/v0.1.1-beta/HarborX-iOS-0.1.1.ipa",
+          "size": 1548374,
+          "minOSVersion": "16.0",
+          "localizedDescription": "يفتح المشغّل بالعرض مباشرة ويظل بالعرض إلى أن تقفله."
+        },
+        {
           "version": "0.1.0",
           "date": "2026-12-06",
           "downloadURL": "https://github.com/mahdi88m2025-afk/Harbor-X-iOS-Releases/releases/download/v0.1.0-beta/HarborX-iOS-0.1.0.ipa",
