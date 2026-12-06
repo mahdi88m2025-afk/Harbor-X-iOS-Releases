@@ -1,0 +1,27 @@
+{
+  "name": "Harbor X iOS",
+  "identifier": "io.harborx.mobile.source",
+  "sourceURL": "https://raw.githubusercontent.com/mahdi88m2025-afk/Harbor-X-iOS-Releases/main/apps.json",
+  "apps": [
+    {
+      "name": "Harbor X",
+      "bundleIdentifier": "io.harborx.mobile",
+      "developerName": "Harbor X",
+      "subtitle": "المشغّل ومكتبة المشاهدة",
+      "localizedDescription": "تشغيل ومكتبة وترجمة عربية على الآيفون.",
+      "iconURL": "https://raw.githubusercontent.com/mahdi88m2025-afk/Harbor-X-iOS-Releases/main/icon.png",
+      "tintColor": "33DBB9",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/mahdi88m2025-afk/Harbor-X-iOS-Releases/releases/download/v0.1.0-beta/HarborX-iOS-0.1.0.ipa",
+          "size": 1538874,
+          "minOSVersion": "16.0",
+          "localizedDescription": "أول إصدار تجريبي للآيفون. تم التحقق من البناء والملف؛ اختبار SideStore على جهاز فعلي قيد الانتظار."
+        }
+      ]
+    }
+  ],
+  "news": []
+}
